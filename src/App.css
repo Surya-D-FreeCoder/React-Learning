@@ -1,0 +1,95 @@
+.props1 {
+  display: flex;
+  flex-direction: column;
+  /* align-items: center; */
+  margin:10px;
+  padding: 10px;
+  border: 1px solid black;
+  border-radius: 5px;
+  background-color: #f0f0f0;
+  color :rgb(68, 40, 40);
+  width: 400px;
+}
+
+.profile-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin:10px;
+  padding: 10px;
+  border: 1px solid black;
+  border-radius: 5px;
+  background-color: #f0f0f0;
+  color :rgb(68, 40, 40);
+  width: 400px;
+}
+
+
+.employeeCard {
+  width: 320px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  margin: 20px;
+  border-radius: 18px;
+  background: linear-gradient(145deg, #ffffff, #f4f7ff);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+  transition: all 0.3s ease;
+  font-family: "Poppins", sans-serif;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.employeeCard:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.18);
+}
+
+.employeeCard h2 {
+  margin-bottom: 18px;
+  color: #2c3e50;
+  font-size: 1.6rem;
+  text-align: center;
+  border-bottom: 2px solid #eaeaea;
+  padding-bottom: 10px;
+}
+
+.employeeCard p {
+  margin: 10px 0;
+  color: #555;
+  font-size: 0.95rem;
+  display: flex;
+  justify-content: space-between;
+}
+
+.employeeCard p strong {
+  color: #222;
+}
+
+.status {
+  margin-top: 15px;
+  padding: 8px 14px;
+  border-radius: 20px;
+  text-align: center;
+  font-weight: 600;
+  justify-content: center !important;
+}
+
+.active {
+  background-color: #e8f9ee;
+  color: #1e8e3e;
+}
+
+.inactive {
+  background-color: #ffe8e8;
+  color: #d93025;
+}
+
+.employeeContainer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  justify-content: center;
+  padding: 30px;
+  background: #f5f7fa;
+  /* min-height: 100vh; */
+}
