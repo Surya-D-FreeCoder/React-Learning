@@ -10,6 +10,11 @@ import Task1 from './PropsPractice/Tasks/Task1'
 import Task2 from './PropsPractice/Tasks/Task2'
 import Counter from './UseState/Counter'
 import HideShow from './UseState/HideShow'
+import Likes from './UseState/Likes'
+import LiveName from './UseState/LiveName'
+import AddFruits from './UseState/AddFruits'
+import DeleteFruits from './UseState/DeleteFruits'
+import Todo from './UseState/Todo'
 
 function App() {
 
@@ -30,8 +35,16 @@ function App() {
 
       <Counter/>
 
-      <HideShow/>*/}
-      
+      <HideShow/>
+
+      <Likes/>
+
+      <LiveName/>
+
+      <AddFruits/>
+      <DeleteFruits/> */}
+
+      <Todo/>
 
     </>
   )
